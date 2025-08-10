@@ -1,9 +1,8 @@
 import mongoose from "mongoose";
+import dotenv from "dotenv";
 
+dotenv.config();
+const MONGO_URL = process.env.MONGO_URL;
 export const connectDB = async () => {
-  await mongoose
-    .connect(
-      "mongodb+srv://harithpradeepan:CFaygD65IV5OvGRw@cluster0.tbjolhj.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"
-    )
-    .then(() => console.log("db connected"));
+  await mongoose.connect(MONGO_URL).then(() => console.log("db connected"));
 };
