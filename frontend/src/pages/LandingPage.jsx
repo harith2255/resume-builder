@@ -128,7 +128,7 @@ const LandingPage = () => {
               </h1>
               <p className={landingPageStyles.description}>
                 Create job-winning resumes with expertly designed templates.
-                ATS_friendly,recruiter-approved and tailored to your career
+                ATS-friendly,recruiter-approved and tailored to your career
                 goals.
               </p>
               <div className={landingPageStyles.ctaButtons}>
@@ -157,18 +157,18 @@ const LandingPage = () => {
               <div className={landingPageStyles.statsContainer}>
                 {[
                   {
-                    value: "50K+",
-                    label: "Resumes Created",
+                    value: "Simple",
+                    label: "Easy to Understand",
                     gradient: "from-violet-600 to-fuchsia-600",
                   },
                   {
-                    value: "4.9★",
-                    label: "User Rating",
+                    value: "Clean",
+                    label: "User Friendly UI",
                     gradient: "from-orange-500 to-red-500",
                   },
                   {
-                    value: "5 Min",
-                    label: "Build Time",
+                    value: "Quick",
+                    label: "Fast Setup Time",
                     gradient: "from-emerald-500 to-teal-500",
                   },
                 ].map((stat, idx) => (
@@ -465,8 +465,8 @@ const LandingPage = () => {
                   </span>
                 </h2>
                 <p className={landingPageStyles.ctaDescription}>
-                  Join thousands of professionals who landed their dream jobs
-                  with our platform
+                  Create a professional resume in minutes with our user-friendly
+                  interface
                 </p>
                 <button
                   className={landingPageStyles.ctaButton}
@@ -487,7 +487,7 @@ const LandingPage = () => {
         <div className={landingPageStyles.footerContainer}>
           <div className={landingPageStyles.footerText}>
             Crafted with{" "}
-            <span className={landingPageStyles.footerHeart}>❤️</span> by{""}
+            <span className={landingPageStyles.footerHeart}>❤️</span> by{" "}
             <a
               href="https://github.com/harith2255"
               target="_blank"
